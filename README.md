@@ -51,8 +51,8 @@ The testbenches are located in the `testbench/` directory and are intended to be
 ## Implementation
 
 - **FPGA Family:** Intel Cyclone IV E
-- **FPGA Device:** 5CSXFC6D6F31C7
-- **Design Software:** Intel Quartus Prime
+- **FPGA Device:** EP4CE115F29C7
+- **Design Software:** Intel Quartus Prime 17.1
 - **Simulation:** ModelSim
 - **HDL:** Verilog
 
