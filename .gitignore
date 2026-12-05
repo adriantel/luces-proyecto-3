@@ -1,0 +1,24 @@
+# Quartus
+db/
+incremental_db/
+output_files/
+
+# ModelSim generated files
+simulation/modelsim/rtl_work/
+simulation/modelsim/*.vo
+simulation/modelsim/*.sdo
+simulation/modelsim/*.wlf
+simulation/modelsim/msim_transcript
+simulation/modelsim/*.bak*
+simulation/modelsim/*.sft
+
+# Quartus workspace
+*.qws
+
+# Backups and reports
+*.bak
+*.rpt
+
+# OS
+Thumbs.db
+.DS_Store
