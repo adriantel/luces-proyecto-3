@@ -42,12 +42,6 @@ P3/
 └── README.md
 ```
 
-## Technologies and Tools
-
-- **HDL:** Verilog
-- **FPGA Design:** Intel Quartus Prime
-- **Simulation:** ModelSim
-
 ## Simulation and Verification
 
 The project includes dedicated testbenches to verify the behavior of the different hardware modules.
@@ -56,8 +50,11 @@ The testbenches are located in the `testbench/` directory and are intended to be
 
 ## Implementation
 
-- **Target FPGA:** Cyclone IV 5CSXFC6D6F31C7
-- **Quartus Project:** `P3.qpf`
+- **FPGA Family:** Intel Cyclone IV E
+- **FPGA Device:** 5CSXFC6D6F31C7
+- **Design Software:** Intel Quartus Prime
+- **Simulation:** ModelSim
+- **HDL:** Verilog
 
 ## Documentation
 
@@ -70,9 +67,9 @@ The report includes:
 - ModelSim simulation waveforms and verification results.
 - FPGA board implementation and functional testing.
 
-## Author
+## Authors
 
-**Adrián Rubio Hervás**     [GitHub Profile](https://github.com/adriantel)
-**Diego Alonso Romera**     [GitHub Profile](https://github.com/di0603)
+- **Diego Alonso Romera**     [GitHub Profile](https://github.com/di0603)
+- **Adrián Rubio Hervás**     [GitHub Profile](https://github.com/adriantel)
 
 
