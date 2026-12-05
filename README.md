@@ -34,7 +34,8 @@ P3/
 │   ├── tb_luces_moore.v
 │   ├── tb_luces_speed.v
 │   └── tb_speed_control.v
-│
+├── docs/
+│   └── Project_3_Report.pdf
 ├── P3.qpf
 ├── P3.qsf
 ├── .gitignore
@@ -55,7 +56,7 @@ The testbenches are located in the `testbench/` directory and are intended to be
 
 ## Implementation
 
-- **Target FPGA:** [FPGA device]
+- **Target FPGA:** Cyclone IV 5CSXFC6D6F31C7
 - **Quartus Project:** `P3.qpf`
 
 ## Documentation
@@ -71,8 +72,7 @@ The report includes:
 
 ## Author
 
-**Adrián Rubio Hervás**
-**Diego Alonso Romera**
+**Adrián Rubio Hervás**     [GitHub Profile](https://github.com/adriantel)
+**Diego Alonso Romera**     [GitHub Profile](https://github.com/di0603)
 
-[GitHub Profile](https://github.com/adriantel)
-[GitHub Profile](https://github.com/di0603)
+
