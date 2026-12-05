@@ -11,7 +11,7 @@ This project implements a digital LED control system using Verilog HDL. It inclu
 - Modular hardware design using Verilog HDL.
 - Finite State Machines (FSMs) for control logic.
 - Counter modules and variable counter implementations.
-- LED control using Moore-based logic.
+- Moore and Mealy finite state machines.
 - Speed control functionality.
 - Independent testbenches for module verification.
 
@@ -55,6 +55,9 @@ The testbenches are located in the `testbench/` directory and are intended to be
 - **Design Software:** Intel Quartus Prime 17.1
 - **Simulation:** ModelSim
 - **HDL:** Verilog
+- **Top-Level Entity:** `luces_speed`
+
+![FPGA implementation](docs/images/fpga_implementation.png)
 
 ## Documentation
 
